@@ -1,0 +1,6 @@
+PCB-001 90 Pass
+PCB-002 62 Fail
+PCB-003 78 Pass
+PCB-001 93 Pass
+PCB-002 62 Fail
+PCB-003 78 Pass
